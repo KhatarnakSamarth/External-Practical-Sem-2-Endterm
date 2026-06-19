@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 1.5rem;
+    align-items: center;
+    background-color: lightgreen;
+    flex-wrap: wrap;
+    gap: 1rem;
+    border-bottom: 2px solid darkgreen;
+}
+
+h1 {
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav,
+nav>ul {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    color: darkblue;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+
+#main {
+    width: 100%;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+    background-color: rgb(243, 252, 243);
+}
+
+h2{
+    color: darkgreen;
+}
+
+h3{
+    color: darkred;
+    margin-bottom: 10px;
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px lightgreen;
+    text-align: center;
+    width: 350px;
+}
+
+h2 {
+    color: #333;
+}
+
+input {
+    padding: 10px;
+    width: 100%;
+    margin: 15px 0;
+    accent-color: slategrey;
+    border: 2px solid lightgreen;
+    border-radius: 1rem;
+}
+
+button {
+    padding: 10px 20px;
+    background: lightgreen;
+    color: darkgreen;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: greenyellow;
+}
+
+#result {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    color: crimson;
+    text-align: left;
+}
+
+
+footer {
+    padding: 1rem;
+    background: lightgreen;
+    color: crimson;
+    font-weight: bold;
+    text-align: center;
+    border-top: 2px solid darkgreen;
+}
